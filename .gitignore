@@ -1,0 +1,14 @@
+# 输出
+output/
+*.xlsx
+!assets/*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 系统
+.DS_Store
+Thumbs.db
+*.zip
