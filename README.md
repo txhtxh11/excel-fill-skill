@@ -11,11 +11,23 @@
 
 ## 📦 安装
 
-```bash
-# 复制到 OpenClaw 技能目录
-cp -r excel-fill-skill ~/.openclaw/workspace/skills/
+### 一键安装（推荐）
 
-# 安装依赖
+在 OpenClaw 聊天中发送：
+
+> 请帮我安装 excel-fill-skill 技能：git clone https://github.com/txhtxh11/excel-fill-skill.git 到 skills 目录，然后 pip install openpyxl pillow
+
+或手动执行：
+
+```bash
+# Mac / Linux
+cd ~/.openclaw/workspace/skills
+git clone https://github.com/txhtxh11/excel-fill-skill.git
+pip install openpyxl pillow
+
+# Windows (PowerShell)
+cd $env:USERPROFILE\.openclaw\workspace\skills
+git clone https://github.com/txhtxh11/excel-fill-skill.git
 pip install openpyxl pillow
 ```
 
